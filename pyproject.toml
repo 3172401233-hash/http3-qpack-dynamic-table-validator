@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "http3-qpack-dynamic-table-validator"
+version = "1.0.0"
+description = "Generation-fenced HTTP/3 QPACK dynamic table, migration and tenant isolation validator"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Feedback Task" }]
+
+[tool.setuptools.packages.find]
+include = ["qpack_guard*"]
+
+[tool.unittest]
+start-dir = "tests"
+pattern = "test_*.py"
